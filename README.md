@@ -6,7 +6,8 @@ https://fantasia-kittcat.itch.io/the-kid-at-the-back-demo
 
 <img width="1734" height="989" alt="image" src="https://github.com/user-attachments/assets/3ce960f0-791d-4b2f-93b7-bf74e8e15416" />
 <img width="1775" height="998" alt="image" src="https://github.com/user-attachments/assets/3c8bddfe-ea96-422c-ba94-1cc86453ca87" />
-![Uploading image.png…]()
+<img width="1742" height="1014" alt="image" src="https://github.com/user-attachments/assets/f6463ddc-d47b-4b24-9606-f0616ee3f90f" />
+
 
 
 
